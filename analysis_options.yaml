@@ -1,0 +1,9 @@
+analyzer:
+  language:
+    strict-casts: true
+  errors:
+    # onReorder استُبدل في أحدث إصدارات فلاتر، وأبقيناه ليعمل الكود على الأقدم.
+    deprecated_member_use: ignore
+  exclude:
+    - build/**
+    - web/**

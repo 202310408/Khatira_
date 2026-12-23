@@ -1,0 +1,53 @@
+name: khatira
+description: تطبيق ملاحظات هادئ يعمل دون إنترنت.
+publish_to: none
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.0
+  flutter: ">=3.24.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  # إدارة الحالة
+  provider: ^6.1.2
+  # قاعدة البيانات المحلية
+  hive_ce: ^2.10.0
+  hive_ce_flutter: ^2.2.0
+  # الصور من المعرض والكاميرا
+  image_picker: ^1.1.2
+  # حماية الرمز السري
+  flutter_secure_storage: ">=9.2.2 <12.0.0"
+  crypto: ^3.0.3
+  # النسخ الاحتياطي والتصدير
+  archive: ^4.0.0
+  file_picker: ^13.0.0
+  pdf: ^3.11.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  # يحتاجها مُنشئ ملفات بي دي إف لكتابة العربية
+  assets:
+    - assets/fonts/Tajawal-Regular.ttf
+    - assets/fonts/Tajawal-Bold.ttf
+  fonts:
+    - family: Tajawal
+      fonts:
+        - asset: assets/fonts/Tajawal-Regular.ttf
+        - asset: assets/fonts/Tajawal-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/Tajawal-Bold.ttf
+          weight: 700
+    - family: BalooBhaijaan2
+      fonts:
+        - asset: assets/fonts/BalooBhaijaan2-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/BalooBhaijaan2-Bold.ttf
+          weight: 700
